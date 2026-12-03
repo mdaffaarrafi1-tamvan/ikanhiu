@@ -41,6 +41,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 # URL Simulasi 3D
-url_simulasi = "https://mdaffaarrafi1-tamvan.github.io/3D-AAS-Shimdzu-AA-7000/"
+url_simulasi = "https://mdaffaarrafi1-tamvan.github.io/ikanhiu/"
 # Render iframe
 components.iframe(url_simulasi)
